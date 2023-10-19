@@ -10,3 +10,8 @@ Idei de mentori:
 02. Diana Serban (D-Communication)
 ...
 xx. Marian Banica (robotics)
+
+Robotics competitions:
+
+
+* https://www.eurobot.org/
